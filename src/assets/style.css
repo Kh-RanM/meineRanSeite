@@ -1,0 +1,303 @@
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+body {
+    margin: 10px;
+    padding-left: 30px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f5e7ec, #e4efee);
+    color: #514c4e;
+    word-spacing: 3px;
+}
+
+/* خطوط الفصل والمسافات */
+header,
+main > section , #kontakt , .projekt{
+    margin: 0;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #e8d8dd;
+}
+
+/* header*/
+header {
+    display: flex;
+    justify-content: flex-end;
+    padding: 30px;
+    word-spacing: 0;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: inherit;
+    font-size: 1.2rem;
+}
+
+/* erste section*/
+.hero{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    padding-top: 20px;
+}
+
+.hero-text h1 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #751432;
+}
+
+.hero-text h1.anotherColor,
+.hero-label , .skills .bold {
+    color: #276469;
+}
+
+.hero-text p,
+.hero-buttons a {
+    font-size: 1.25rem;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+}
+
+/* project buttom*/
+.hero-buttons a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 320px;
+    max-width: 100%;
+    min-height: 75px;
+    border-radius: 5px;
+}
+
+.btn-red {
+    background-color: #751432;
+    color: white;
+}
+
+/* skills */
+/* Skills */
+.skill {
+    padding: 20px 0;
+}
+
+.skills {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills p {
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.skills .bold {
+    color: #276469;
+    font-weight: bold;
+}
+
+/* Projekte*/
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    grid-template-rows: auto auto; /* سطران حسب المحتوى */
+    gap: 0 70px; /* بين السطور ثم بين الأعمدة */
+    padding: 40px 0 40px 0;
+}
+
+.übermich {
+    color: #751432;  
+}
+
+.about {
+    grid-column: 1;
+    grid-row: 2;
+    line-height: 1.8;
+}
+
+.foto2 {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    align-self: start;
+    text-align: center;
+}
+
+.foto2 img {
+    width: 450px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+}
+
+/*Projekte*/
+.projekt {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px 40px;
+    padding: 40px 0;
+    color: #751432;
+}
+
+.projekt > h2 {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+
+.projekt img {
+    display: block;
+    width: 100%;
+    height: 400px;
+    padding: 20px;
+    object-fit: cover;
+    box-sizing: border-box;
+    object-fit: contain;
+    background: #e4efee;
+    border-radius: 5px;
+}
+
+
+.projekt h3 {
+    margin: 20px 0 15px;
+    font-size: 20px;
+}
+
+.projekt p {
+    color: #7c737b;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* الرابط والوصف جنب بعض */
+.project-links {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.project-links > a {
+    flex-shrink: 0;
+}
+
+.project-links a,
+.project-links summary {
+    display: inline-block;
+    padding-bottom: 8px;
+    color: #751432;
+    font-size: 16px;
+    text-decoration: none;
+    border-bottom: 1px solid #cba4b2;
+    cursor: pointer;
+}
+
+.project-links summary::-webkit-details-marker {
+    display: none;
+}
+.project-links details {
+    order: -1;
+}
+
+
+/* Footer */
+footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+    padding: 30px 0;
+}
+
+footer h2 {
+    color: #751432;
+    margin: 0;
+}
+
+footer a {
+    color: #751432;
+}
+
+/* الجزء السفلي */
+.footer-bottom {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #e8d8dd;
+    padding-top: 20px;
+    color: #897e86;
+}
+
+.footer-bottom a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+
+    body {
+        padding: 0 15px;
+    }
+
+    header {
+        justify-content: center;
+        padding: 20px 0;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero,
+    .about-grid,
+    .projekt {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about,
+    .foto2 {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .skills {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .project-links {
+        flex-wrap: wrap;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}

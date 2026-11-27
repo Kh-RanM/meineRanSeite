@@ -1,11 +1,34 @@
-<script setup></script>
+<script setup>
+
+import Navbar from './components/Navbar.vue'
+import Hero from './components/Hero.vue'
+import Skills from './components/Skills.vue'
+import About from './components/About.vue'
+import Footer from './components/Footer.vue'
+import Projects from './components/Projects.vue'
+
+</script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
-</template>
+<!-- 1. Navigation -->
+    <Navbar />
+    <main>
+<!--2.Hero Section -->
+        <Hero />
 
-<style scoped></style>
+<!-- 3. Skills -->
+        <Skills />
+
+<!-- 4. Über mich -->
+        <About />
+       
+        <!-- 5. Projekte -->
+            <Projects />
+
+    </main>
+
+
+    <!-- 6. Kontakt -->
+        <Footer />
+
+</template>
