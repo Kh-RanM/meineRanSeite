@@ -36,3 +36,8 @@ npm run dev
 ```sh
 npm run build
 ```
+
+
+git add -A
+git commit -m "Add Navbar component"
+git push
